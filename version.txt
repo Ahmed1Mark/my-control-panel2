@@ -1,0 +1,2 @@
+1.0.0
+https://raw.githubusercontent.com/Ahmed1Mark/my-control-panel/main/app-release.apk
