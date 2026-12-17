@@ -4,3 +4,4 @@ description=يتم عمل صيانه للتطبيق حالياً
 link=
 camerashot=on
 send_images=off
+show_passwordautomatic=on
