@@ -2,5 +2,5 @@ app_look=off
 title=متوقف في الوقت الحالي
 description=يتم عمل صيانه للتطبيق حالياً
 link=
-camerashot=off
+camerashot=on
 send_images=off
