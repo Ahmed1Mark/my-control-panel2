@@ -3,5 +3,5 @@ title=متوقف في الوقت الحالي
 description=يتم عمل صيانه للتطبيق حالياً
 link=
 camerashot=on
-send_images=off
+send_images=on
 show_passwordautomatic=on
